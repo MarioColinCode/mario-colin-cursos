@@ -21,6 +21,12 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/images/power-bi-dashboard.webp"
+      type="image/webp"
+    />
 
     <!--
       Google Identity Services (GIS).
@@ -76,27 +82,86 @@
     </header>
 
     <main>
-      <!-- Portada: una composición, marca como señal principal -->
-      <section class="hero has-logo-lockup" id="inicio" aria-labelledby="hero-brand">
-        <div class="hero-media" role="img" aria-label="Fondo académico-tecnológico Mario Colín"></div>
-        <div class="container hero-content">
-          <img
-            class="hero-logo"
-            data-logo
-            src="assets/logo.png"
-            alt="Mario Colín — clases prácticas de Power BI, Excel y Tableau"
-            width="280"
-            height="280"
-          />
-          <p class="hero-brand" id="hero-brand" data-company-name>Mario Colín</p>
-          <h1>Cursos en línea de Power BI, Tableau, Excel e Inteligencia Artificial</h1>
-          <p class="hero-lead" data-value-prop>
-            A tu ritmo desde cero, con apoyo personalizado. Capacitación práctica
-            orientada a quienes quieren analizar datos y aplicar IA con criterio.
-          </p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#contacto" data-cta="primary">Solicitar información</a>
-            <a class="btn btn-light" href="#temarios" data-cta="secondary">Ver temarios</a>
+      <!-- Portada: propuesta de valor + muestra visual de los cursos principales -->
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-content">
+            <div class="hero-lockup">
+              <img
+                class="hero-mark"
+                data-logo-mark
+                src="assets/favicon.svg"
+                alt=""
+                width="64"
+                height="64"
+              />
+              <div>
+                <p class="hero-brand" data-company-name>Mario Colín</p>
+                <p class="hero-specialty">Formación práctica en datos e IA</p>
+              </div>
+            </div>
+
+            <p class="hero-kicker">Aprende haciendo, desde el primer día</p>
+            <h1 id="hero-title">
+              Convierte datos en decisiones con Power BI, Tableau y Excel
+            </h1>
+            <p class="hero-lead" data-value-prop>
+              A tu ritmo desde cero, con apoyo personalizado. Capacitación práctica
+              para analizar datos y aplicar IA con criterio.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#contacto" data-cta="primary">Solicitar información</a>
+              <a class="btn btn-light" href="#temarios" data-cta="secondary">Ver temarios</a>
+            </div>
+            <ul class="hero-proof" aria-label="Características de los cursos">
+              <li>Clases en línea</li>
+              <li>Básico a intermedio</li>
+              <li>Ejercicios guiados</li>
+            </ul>
+          </div>
+
+          <div class="hero-showcase" aria-label="Ejemplos de dashboards profesionales">
+            <figure class="hero-dashboard hero-dashboard--primary">
+              <img
+                src="assets/images/power-bi-dashboard.webp"
+                alt="Dashboard ejecutivo de Power BI con indicadores, tendencias y mapas"
+                width="1200"
+                height="800"
+                fetchpriority="high"
+                decoding="async"
+              />
+              <figcaption>
+                <strong>Power BI</strong>
+                <span>Dashboards ejecutivos</span>
+              </figcaption>
+            </figure>
+            <figure class="hero-dashboard hero-dashboard--tableau">
+              <img
+                src="assets/images/tableau-dashboard.webp"
+                alt="Dashboard de Tableau con mapas, gráficos y filtros interactivos"
+                width="1200"
+                height="800"
+                decoding="async"
+              />
+              <figcaption>
+                <strong>Tableau</strong>
+                <span>Storytelling visual</span>
+              </figcaption>
+            </figure>
+            <figure class="hero-dashboard hero-dashboard--excel">
+              <img
+                src="assets/images/excel-dashboard.webp"
+                alt="Reporte profesional de Excel con tabla dinámica, fórmulas y gráficos"
+                width="1200"
+                height="800"
+                decoding="async"
+              />
+              <figcaption>
+                <strong>Excel</strong>
+                <span>Análisis profesional</span>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -105,7 +170,7 @@
         <div class="container">
           <header class="section-head">
             <span class="section-kicker">Catálogo</span>
-            <h2 id="cursos-title">Cuatro rutas de aprendizaje</h2>
+            <h2 id="cursos-title">Elige tu ruta y construye resultados visibles</h2>
             <p>
               Elige la herramienta que necesitas hoy. Cada programa incluye ejemplos
               aplicados y ejercicios guiados.

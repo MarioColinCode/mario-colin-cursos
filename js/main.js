@@ -96,14 +96,24 @@
       (course) => `
       <a class="course-tile" data-accent="${course.accent}" href="#temarios" data-course-link="${course.id}">
         <span class="accent-bar" aria-hidden="true"></span>
-        <img src="${course.icon}" alt="" width="64" height="64" />
-        <div>
+        <div class="course-visual${course.image ? "" : " course-visual--icon"}">
+          <img
+            src="${course.image || course.icon}"
+            alt="${course.image ? course.imageAlt : ""}"
+            width="${course.image ? 1200 : 80}"
+            height="${course.image ? 800 : 80}"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="course-body">
           <div class="course-meta">
             <span class="chip">${course.level}</span>
             <span class="chip">${course.duration}</span>
           </div>
           <h3>${course.name}</h3>
           <p>${course.summary}</p>
+          <span class="course-link-label" aria-hidden="true">Ver temario <span>→</span></span>
         </div>
       </a>`
     ).join("");
