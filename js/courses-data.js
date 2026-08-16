@@ -12,6 +12,9 @@ const COURSES = [
     summary:
       "Modelado, DAX esencial y paneles interactivos para convertir datos tabulares en decisiones.",
     icon: "assets/icons/powerbi.svg",
+    image: "assets/images/power-bi-dashboard.webp",
+    imageAlt:
+      "Dashboard ejecutivo de Power BI con indicadores, tendencias y mapas",
     accent: "powerbi",
     modules: [
       {
@@ -76,6 +79,9 @@ const COURSES = [
     summary:
       "Análisis visual, cálculos de tabla y dashboards listos para storytelling con datos.",
     icon: "assets/icons/tableau.svg",
+    image: "assets/images/tableau-dashboard.webp",
+    imageAlt:
+      "Dashboard de Tableau con mapas, gráficos y filtros interactivos",
     accent: "tableau",
     modules: [
       {
@@ -140,6 +146,9 @@ const COURSES = [
     summary:
       "Hojas de cálculo profesionales: tablas, Power Query ligero, fórmulas modernas y paneles.",
     icon: "assets/icons/excel.svg",
+    image: "assets/images/excel-dashboard.webp",
+    imageAlt:
+      "Reporte profesional de Excel con tabla dinámica, fórmulas y gráficos",
     accent: "excel",
     modules: [
       {

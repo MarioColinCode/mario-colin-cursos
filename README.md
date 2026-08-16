@@ -19,6 +19,7 @@ Página web responsive (HTML, CSS y JavaScript) para promocionar cursos en líne
 └── assets/
     ├── logo.svg            # Respaldo hasta LOGOTIPO_ADJUNTO
     ├── favicon.svg
+    ├── images/             # Dashboards profesionales optimizados en WebP
     ├── icons/              # Visuales abstractos por curso
     └── README-ASSETS.md
 ```
@@ -70,6 +71,7 @@ El front incluye el flujo de **Google Identity Services** (`js/auth.js` + script
 
 - Logotipo oficial integrado: `assets/logo.png` (Mario Colín).
 - Celular y redes siguen como marcadores editables en `js/config.js`.
+- Imágenes originales de Power BI, Tableau y Excel integradas en portada y tarjetas.
 - Iconos de herramientas son ilustraciones abstractas propias (sin logos oficiales).
 - El formulario de contacto simula el envío en el cliente; hay que conectar CRM/API/correo.
 
@@ -77,7 +79,8 @@ El front incluye el flujo de **Google Identity Services** (`js/auth.js` + script
 
 - Interfaz responsive con identidad académica-tecnológica
 - Portada con CTA de conversión
-- Secciones/tarjetas de los cuatro cursos
+- Portada visual con ejemplos profesionales de Power BI, Tableau y Excel
+- Tarjetas amplias y responsive para los cuatro cursos
 - Temarios Básico→Intermedio (IA básico) con ejemplos y ejercicios
 - Contacto editable (celular y redes)
 - Logo/favicon preparados
