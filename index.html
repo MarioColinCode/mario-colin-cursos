@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Cursos en línea de Power BI, Tableau, Excel e Inteligencia Artificial. Formación práctica de nivel básico a intermedio."
+    />
+    <title>Mario Colín · Cursos en línea de datos e IA</title>
+
+    <!-- Faviconos a partir del logotipo -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!--
+      Google Identity Services (GIS).
+      Solo funciona tras configurar GOOGLE_CLIENT_ID y orígenes OAuth.
+      Ver js/config.js y README.md.
+    -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav" id="top-nav">
+        <a class="brand" href="#inicio" id="site-brand">
+          <img data-logo-mark src="assets/favicon.svg" alt="" width="42" height="42" />
+          <span class="brand-text">
+            <span class="brand-name" data-company-name>Mario Colín</span>
+            <span class="brand-tag" data-company-tagline>Clases prácticas de Power BI, Excel y Tableau</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#temarios">Temarios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <span class="user-chip" id="user-chip">
+            <img alt="" width="28" height="28" />
+            <span data-user-name></span>
+          </span>
+          <button type="button" class="btn btn-ghost" id="btn-login" data-open-auth>
+            Iniciar sesión
+          </button>
+          <button type="button" class="btn btn-ghost" id="btn-logout" hidden>
+            Cerrar sesión
+          </button>
+          <a class="btn btn-primary" href="#contacto" data-cta="primary">Solicitar información</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Portada: una composición, marca como señal principal -->
+      <section class="hero has-logo-lockup" id="inicio" aria-labelledby="hero-brand">
+        <div class="hero-media" role="img" aria-label="Fondo académico-tecnológico Mario Colín"></div>
+        <div class="container hero-content">
+          <img
+            class="hero-logo"
+            data-logo
+            src="assets/logo.png"
+            alt="Mario Colín — clases prácticas de Power BI, Excel y Tableau"
+            width="280"
+            height="280"
+          />
+          <p class="hero-brand" id="hero-brand" data-company-name>Mario Colín</p>
+          <h1>Cursos en línea de Power BI, Tableau, Excel e Inteligencia Artificial</h1>
+          <p class="hero-lead" data-value-prop>
+            A tu ritmo desde cero, con apoyo personalizado. Capacitación práctica
+            orientada a quienes quieren analizar datos y aplicar IA con criterio.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contacto" data-cta="primary">Solicitar información</a>
+            <a class="btn btn-light" href="#temarios" data-cta="secondary">Ver temarios</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cursos" aria-labelledby="cursos-title">
+        <div class="container">
+          <header class="section-head">
+            <span class="section-kicker">Catálogo</span>
+            <h2 id="cursos-title">Cuatro rutas de aprendizaje</h2>
+            <p>
+              Elige la herramienta que necesitas hoy. Cada programa incluye ejemplos
+              aplicados y ejercicios guiados.
+            </p>
+          </header>
+          <div class="course-grid" id="course-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="temarios" aria-labelledby="temarios-title">
+        <div class="container">
+          <header class="section-head">
+            <span class="section-kicker">Programa académico</span>
+            <h2 id="temarios-title">Temarios con ejemplos y ejercicios</h2>
+            <p>
+              Power BI, Tableau y Excel: nivel básico a intermedio. Inteligencia
+              Artificial: nivel básico. Contenidos alineados a prácticas habituales
+              de cada herramienta.
+            </p>
+          </header>
+
+          <div class="syllabus-tabs" id="syllabus-tabs" role="tablist" aria-label="Cursos"></div>
+          <div id="syllabus-panels"></div>
+
+          <div style="margin-top: 2rem">
+            <div class="cta-band">
+              <div>
+                <h2>¿Listo para capacitarte?</h2>
+                <p>
+                  Solicita información o inscríbete. Te orientamos sobre el curso y
+                  el nivel más adecuado para tu objetivo.
+                </p>
+              </div>
+              <div class="hero-cta">
+                <a class="btn btn-primary" href="#contacto" data-cta="enroll">Inscribirme</a>
+                <a class="btn btn-light" href="#contacto" data-cta="primary">Solicitar información</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacto" aria-labelledby="contacto-title">
+        <div class="container">
+          <header class="section-head">
+            <span class="section-kicker">Contacto</span>
+            <h2 id="contacto-title">Hablemos de tu formación</h2>
+            <p>
+              Completa el formulario o escríbenos por celular o redes. Los datos de
+              contacto se editan en <code>js/config.js</code>.
+            </p>
+          </header>
+
+          <div class="contact-layout">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-row">
+                  <label for="name">Nombre</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="form-row">
+                  <label for="email">Correo</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required />
+                </div>
+                <div class="form-row">
+                  <label for="course">Curso de interés</label>
+                  <select id="course" name="course" required>
+                    <option value="">Selecciona…</option>
+                    <option>Power BI</option>
+                    <option>Tableau</option>
+                    <option>Excel</option>
+                    <option>Inteligencia Artificial</option>
+                    <option>Varios / no estoy seguro</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="message">Mensaje</label>
+                  <textarea id="message" name="message" placeholder="Cuéntanos tu objetivo o disponibilidad"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" data-cta="primary">
+                  Solicitar información
+                </button>
+                <p class="form-note" id="form-feedback">
+                  El envío es local (demo). Conecta este formulario a tu API, CRM o
+                  servicio de correo para producción.
+                </p>
+              </div>
+            </form>
+
+            <aside class="contact-aside">
+              <h3>Canales editables</h3>
+              <ul class="contact-list">
+                <li>
+                  <span>Celular</span>
+                  <a id="contact-phone" href="tel:+525531080000">55 3108 0000</a>
+                </li>
+                <li>
+                  <span>Correo</span>
+                  <a id="contact-email" href="#">contacto@NOMBRE_EMPRESA.ejemplo</a>
+                </li>
+                <li>
+                  <span>Horario</span>
+                  <strong id="contact-hours">—</strong>
+                </li>
+                <li>
+                  <span>Ubicación</span>
+                  <strong id="contact-location">—</strong>
+                </li>
+              </ul>
+
+              <h3>Redes sociales</h3>
+              <div class="social-links">
+                <a data-social="instagram" href="https://www.instagram.com/mariocolm">Instagram @mariocolm</a>
+                <a data-social="tiktok" href="https://www.tiktok.com/@mariosincolin">TikTok @mariosincolin</a>
+                <a data-social="linkedin" href="#">LinkedIn</a>
+                <a data-social="youtube" href="#">YouTube</a>
+                <a data-social="facebook" href="#">Facebook</a>
+                <a data-social="x" href="#">X</a>
+              </div>
+
+              <div class="edit-hint">
+                Celular, Instagram y TikTok ya configurados en
+                <code>js/config.js</code>. Añade otras redes ahí cuando las tengas.
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>
+          © <span id="year"></span>
+          <span data-company-name>Mario Colín</span>. Formación en análisis de
+          datos e IA.
+        </p>
+        <div class="footer-links">
+          <a href="#cursos">Cursos</a>
+          <a href="#temarios">Temarios</a>
+          <a href="dashboard.html">Dashboard clientes</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal de autenticación Google -->
+    <div class="modal" id="auth-modal" hidden>
+      <div class="modal-backdrop" data-close-auth></div>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+        <button type="button" class="modal-close" data-close-auth aria-label="Cerrar">
+          ×
+        </button>
+        <h2 id="auth-title">Iniciar sesión con Google</h2>
+        <p>
+          Flujo preparado con Google Identity Services. Requiere
+          <code>GOOGLE_CLIENT_ID</code> válido y verificación de token en backend
+          para un entorno productivo.
+        </p>
+        <div id="google-signin-button"></div>
+        <div class="auth-status warn" id="auth-status">
+          Autenticación no operativa hasta configurar credenciales.
+        </div>
+      </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/courses-data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

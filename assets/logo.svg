@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logotipo provisional">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3A4A"/>
+      <stop offset="100%" stop-color="#1A8A7A"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="22" fill="url(#g)"/>
+  <path d="M28 78 V42 h14 l18 28 18-28 h14 v36 h-12 V56 L66 78 H54 L40 56 v22z" fill="#E8F6F3"/>
+  <circle cx="92" cy="36" r="8" fill="#7EE0D0"/>
+</svg>

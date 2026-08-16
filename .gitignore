@@ -1,0 +1,17 @@
+# Archivos del sistema y editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# Entornos y secretos (nunca subir credenciales)
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+
+# Dependencias / caché
+node_modules/
+.vscode/
+.idea/

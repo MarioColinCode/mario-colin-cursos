@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Dashboard de clientes (DEMO) · Mario Colín</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  </head>
+  <body class="dash-body">
+    <div class="dash-shell">
+      <aside class="dash-sidebar">
+        <a class="brand" href="index.html" id="site-brand">
+          <img data-logo-mark src="assets/favicon.svg" alt="" width="42" height="42" />
+          <span class="brand-text">
+            <span class="brand-name" data-company-name>Mario Colín</span>
+            <span class="brand-tag">Admin · DEMO</span>
+          </span>
+        </a>
+
+        <nav class="dash-nav" aria-label="Secciones del dashboard">
+          <button type="button" aria-current="page">Clientes</button>
+          <button type="button" disabled title="Próximamente">Inscripciones</button>
+          <button type="button" disabled title="Próximamente">Reportes</button>
+        </nav>
+
+        <a class="back-link" href="index.html">← Volver al sitio</a>
+      </aside>
+
+      <div class="dash-main">
+        <div class="dash-top">
+          <div>
+            <h1>Administración de clientes</h1>
+            <p id="auth-gate-note" style="margin: 0.35rem 0 0; color: var(--muted); font-size: 0.9rem"></p>
+          </div>
+          <div class="nav-actions">
+            <button type="button" class="btn btn-ghost" data-open-auth>Google Sign-In</button>
+            <button type="button" class="btn btn-primary" id="btn-export-demo">
+              Exportar JSON (DEMO)
+            </button>
+          </div>
+        </div>
+
+        <div class="demo-banner" role="status">
+          <strong>Datos de ejemplo.</strong>
+          <span>
+            Todos los registros están etiquetados como [DEMO]. No son clientes reales.
+            Sustituye esta fuente por tu API o base de datos cuando el backend esté listo.
+          </span>
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi">
+            <span>Total (demo)</span>
+            <strong id="kpi-total">0</strong>
+          </div>
+          <div class="kpi">
+            <span>Activos</span>
+            <strong id="kpi-activos">0</strong>
+          </div>
+          <div class="kpi">
+            <span>Prospectos</span>
+            <strong id="kpi-prospectos">0</strong>
+          </div>
+          <div class="kpi">
+            <span>Cursos distintos</span>
+            <strong id="kpi-cursos">0</strong>
+          </div>
+        </div>
+
+        <section class="panel" aria-labelledby="tabla-title">
+          <h2 id="tabla-title" class="visually-hidden" style="position: absolute; width: 1px; height: 1px; overflow: hidden">
+            Listado de clientes demo
+          </h2>
+          <div class="toolbar">
+            <input id="filter-q" type="search" placeholder="Buscar nombre, correo o ID…" aria-label="Buscar" />
+            <select id="filter-status" aria-label="Filtrar por estado">
+              <option value="all">Todos los estados</option>
+              <option value="activo">Activo</option>
+              <option value="prospecto">Prospecto</option>
+              <option value="inactivo">Inactivo</option>
+            </select>
+            <select id="filter-course" aria-label="Filtrar por curso">
+              <option value="all">Todos los cursos</option>
+              <option>Power BI</option>
+              <option>Tableau</option>
+              <option>Excel</option>
+              <option>IA</option>
+            </select>
+          </div>
+
+          <table class="clients-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Correo</th>
+                <th>Curso</th>
+                <th>Estado</th>
+                <th>Alta</th>
+                <th>Notas</th>
+              </tr>
+            </thead>
+            <tbody id="clients-tbody"></tbody>
+          </table>
+        </section>
+      </div>
+    </div>
+
+    <div class="modal" id="auth-modal" hidden>
+      <div class="modal-backdrop" data-close-auth></div>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+        <button type="button" class="modal-close" data-close-auth aria-label="Cerrar">×</button>
+        <h2 id="auth-title">Iniciar sesión con Google</h2>
+        <p>
+          Estructura lista. Configura <code>GOOGLE_CLIENT_ID</code> en
+          <code>js/config.js</code> y valida el token en tu backend antes de
+          restringir este dashboard en producción.
+        </p>
+        <div id="google-signin-button"></div>
+        <div class="auth-status warn" id="auth-status">
+          Autenticación no operativa hasta configurar credenciales.
+        </div>
+      </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>
